@@ -1,0 +1,5 @@
+name = input("Name: ")
+age = int(input("Age: "))
+cgpa = float(input("CGPA: "))
+print(f"{name} is {age} years old with CGPA {cgpa}")
+print(type(name), type(age), type(cgpa))
